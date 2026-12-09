@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Upcoming CP Contests</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <nav class="topnav" id="topnav"></nav>
+    <header>
+      <h1>Upcoming contests</h1>
+      <p class="muted">Codeforces, AtCoder, CodeChef and LeetCode in one place. All times are in <b id="tz">your timezone</b>.</p>
+    </header>
+
+    <aside class="guide" id="guide" hidden>
+      <div class="guide-head">
+        <h2>New to competitive programming?</h2>
+        <button class="link muted" id="guideClose">Got it, hide this</button>
+      </div>
+      <ul>
+        <li><b>What's a contest?</b> A set of problems you solve within a time limit, usually about 2 hours. You can join from home.</li>
+        <li><b>Where should I start?</b> Pick contests marked <span class="good">Good for beginners</span>: Codeforces Div. 4 / Div. 3, AtCoder ABC, CodeChef Starters or LeetCode Weekly.</li>
+        <li><b>Do I need to register?</b> Yes, on most sites. Press <b>Register</b> on a contest below, and open <b>How to join</b> for the steps.</li>
+        <li><b>What does "rated" mean?</b> Your rating goes up or down depending on how you do. Everyone starts somewhere, so don't worry about it.</li>
+      </ul>
+    </aside>
+
+    <nav class="tabs" id="platforms" aria-label="Platform"></nav>
+    <div class="filters">
+      <div class="chips" id="categories" aria-label="Category"></div>
+      <label class="toggle"><input type="checkbox" id="beginnerOnly" /> Beginner-friendly only</label>
+    </div>
+
+    <section id="next" class="next" aria-label="Next contest in each category"></section>
+
+    <p class="muted" id="status">Loading contests…</p>
+    <div id="list"></div>
+
+    <footer class="muted">
+      Data comes straight from each site and refreshes every 10 minutes ·
+      <button id="refresh" class="link">refresh now</button> ·
+      <button id="guideOpen" class="link">beginner guide</button>
+    </footer>
+  </main>
+  <script src="/common.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

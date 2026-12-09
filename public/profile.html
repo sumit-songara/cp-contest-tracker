@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My profile · CP Contests</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main>
+    <nav class="topnav" id="topnav"></nav>
+
+    <section id="dash">
+      <header>
+        <h1>My CP profile</h1>
+        <p class="muted">Paste your usernames to see your ratings, rating history and activity heatmap in one place. No sign-up needed.</p>
+        <p class="note" id="sharedNote" hidden>
+          You're viewing a shared profile. <button class="link" id="saveShared">Save as my profile</button> ·
+          <a href="/profile">Go to my profile</a>
+        </p>
+        <p class="muted" id="dashStatus"></p>
+      </header>
+
+      <div class="h2-row">
+        <h2>Usernames</h2>
+        <button class="link muted" id="shareBtn" hidden>Copy share link</button>
+      </div>
+      <p class="muted">Paste a username or profile link. Everything shown comes from each site's public profile, and your usernames are only saved in this browser.</p>
+      <ul class="accounts" id="accounts"></ul>
+
+      <div id="activity" hidden>
+        <h2>Activity <span class="muted small">· submissions, last 12 months</span></h2>
+        <div class="chips" id="heatFilter"></div>
+        <div class="summary" id="heatSummary"></div>
+        <div class="heat-wrap"><div id="heatmap"></div></div>
+      </div>
+
+      <div id="ratings"></div>
+
+      <footer class="muted">
+        Stats are refreshed every 30 minutes · <button class="link" id="refreshStats">refresh now</button>
+      </footer>
+    </section>
+  </main>
+  <div id="tip" class="tip" hidden></div>
+  <script src="/common.js"></script>
+  <script src="/profile.js"></script>
+</body>
+</html>
